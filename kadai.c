@@ -2,6 +2,8 @@
 
 int main(void) {
   int i = 0;
-  printf("hello");
+  while (i < 10) {
+    printf("hello %d", i);
+  }
   return 0;
 }
